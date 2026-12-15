@@ -167,6 +167,7 @@
 - [Kodi](https://kodi.tv/) - 📺 Media player
 - [Calibre](https://calibre-ebook.com/) - 📚 E-book manager
 - [Zentyal](https://www.zentyal.com/) - 🚀 Easy Linux Server Solution Alternative to Windows Server
+- [yoio](https://github.com/bitchballout/yoio-bot) - 🤖 Brazilian rule-based chatbot for Android, open source and with no AI (MIT)
 
 <div align="right"><a href="#readme-top">⬆️ Back to top</a></div>
 

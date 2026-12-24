@@ -167,6 +167,7 @@
 - [Kodi](https://kodi.tv/) - 📺 Media player
 - [Calibre](https://calibre-ebook.com/) - 📚 E-book manager
 - [Zentyal](https://www.zentyal.com/) - 🚀 Easy Linux Server Solution Alternative to Windows Server
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 🩺 Open-source 15-language clinical calculator & Vietnam medical directory suite: 60 browser-private calculators, 52 health quizzes, 134,700+ facilities, 5 `SKILL.md` skills, and zero-auth Remote MCP (Zero-PHI)
 
 <div align="right"><a href="#readme-top">⬆️ Back to top</a></div>
 

@@ -73,6 +73,7 @@
 
 ## ⚡ Productivity
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 - [LibreOffice](https://www.libreoffice.org/) - 📄 Office suite
 - [Joplin](https://github.com/laurent22/joplin) - 📓 Note-taking app
 - [Zim](https://github.com/jaap-karssenberg/zim-desktop-wiki) - 📚 Desktop wiki

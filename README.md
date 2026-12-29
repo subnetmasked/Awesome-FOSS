@@ -77,6 +77,7 @@
 - [Joplin](https://github.com/laurent22/joplin) - 📓 Note-taking app
 - [Zim](https://github.com/jaap-karssenberg/zim-desktop-wiki) - 📚 Desktop wiki
 - [Thunderbird](https://www.thunderbird.net/en-GB/) - 📥 Email & chat client
+- [VoxtMini](https://actnow.dev/voxtmini) - 🎙️ macOS dictation app that types what you say into any app in English, Chinese or Japanese, with speech models that run on the Mac by default
 
 <div align="right"><a href="#readme-top">⬆️ Back to top</a></div>
 
